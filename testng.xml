@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Suite">
+  <test thread-count="5" name="Test">
+    <classes>
+      <class name="com.qentelli.mavenDemo.AppTest"/>
+      <class name="com.qentelli.mavenDemo.tests.LoginTest"/>
+      <class name="com.qentelli.mavenDemo.tests.ProductTest"/>
+      <class name="com.qentelli.mavenDemo.base.BaseTest"/>
+    </classes>
+  </test> <!-- Test -->
+</suite> <!-- Suite -->
